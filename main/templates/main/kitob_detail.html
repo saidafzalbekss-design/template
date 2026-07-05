@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ kitob.nom }}</title>
+</head>
+<body>
+    <h1>{{ kitob.nom }}</h1>
+    <p>Yil: {{ kitob.yil }}</p>
+    <p>Narx: {{ kitob.narx }} so'm</p>
+    <p>
+        Muallif:
+        <a href="{% url 'muallif_detail' kitob.muallif.id %}">
+            {{ kitob.muallif.ism_familiya }}
+        </a>
+    </p>
+
+    <a href="{% url 'bosh_sahifa' %}">← Orqaga</a>
+</body>
+</html>

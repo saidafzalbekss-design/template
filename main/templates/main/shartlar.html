@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Shartlar</title>
+</head>
+<body>
+    <h1>Kitoblar holati</h1>
+    {% for k in kitoblar %}
+        {% if k.mavjud %}
+            <p style="color: green">{{ k.nom }}</p>
+        {% else %}
+            <p style="color: red">{{ k.nom }} — Mavjud emas</p>
+        {% endif %}
+    {% endfor %}
+</body>
+</html>

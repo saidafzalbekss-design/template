@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Filtrlar</title>
+</head>
+<body>
+    <h1>Filtrlar sinovi</h1>
+    <p>Katta harf: {{ matn|upper }}</p>
+    <p>Kichik harf: {{ matn|lower }}</p>
+    <p>Har so'z bosh harfi: {{ matn|title }}</p>
+    <p>Uzunligi: {{ matn|length }}</p>
+    <p>Songa 10 qo'shish: {{ son|add:10 }}</p>
+    <p>Ism (default bilan): {{ ism|default:"Mehmon" }}</p>
+</body>
+</html>

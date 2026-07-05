@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ muallif.ism_familiya }}</title>
+</head>
+<body>
+    <h1>{{ muallif.ism_familiya }}</h1>
+    <p>Tug'ilgan yili: {{ muallif.tugilgan_yili }}</p>
+    <p>Shahar: {{ muallif.shahar }}</p>
+    <p>{{ muallif.bio }}</p>
+
+    <h2>Kitoblari:</h2>
+    <ul>
+        {% for k in muallif.kitoblari.all %}
+            <li>{{ k.nom }} ({{ k.yil }})</li>
+        {% empty %}
+            <li>Bu muallifning kitoblari topilmadi</li>
+        {% endfor %}
+    </ul>
+
+    <a href="{% url 'bosh_sahifa' %}">← Bosh sahifaga qaytish</a>
+</body>
+</html>

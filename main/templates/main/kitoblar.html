@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Kitoblar ro'yxati</title>
+</head>
+<body>
+    <h1>Kitoblar ro'yxati</h1>
+    <ul>
+        {% for k in kitoblar %}
+            <li>{{ k.nom }} ({{ k.yil }})</li>
+        {% empty %}
+            <li>Hozircha kitoblar yo'q</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

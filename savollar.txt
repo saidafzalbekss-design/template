@@ -1,0 +1,111 @@
+================================================================
+  IT SHAHARCHA  —  Django darslari  —  64-dars
+  UY VAZIFASI: NAZARIY SAVOLLAR
+  (Templates va render())
+================================================================
+
+Talaba F.I.O: _______________________________
+Guruh:        _______________________________
+Sana:         _______________________________
+
+
+KO'RSATMA:
+Quyidagi savollarga shu faylda javob bering. Har bir savolning
+ostidagi "JAVOB:" qatoriga o'z so'zlaringiz bilan, qisqa (2-3
+jumla) yozing. Internetdan ko'chirib olmang.
+
+
+----------------------------------------------------------------
+SAVOL 1.
+Template (shablon) nima va Django'da u nima uchun kerak?
+O'z so'zlaringiz bilan tushuntiring.
+
+JAVOB:
+kop kod yozmaslikka vaqtni tejaydi va birini ozgartirsa hammasi ozgaradi ozgartirish oson
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 2.
+render() funksiyasi nima qiladi? U qanday 3 ta ishni bajaradi?
+
+JAVOB:
+backenddagi malumotini htmlga yuboradi, 1request qabul qiladi 2html nomiga malumot yuboradi context qabul qiladi
+________________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 3.
+Context nima? View'dan template'ga ma'lumot qanday uzatiladi?
+
+JAVOB:
+backenddagi malumotlarni fronttendga yuborish uchun ishlatilinadi dict uslubida
+________________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 4.
+{{ }} va {% %} o'rtasidagi farq nima? Har biriga misol keltiring.
+
+JAVOB:
+{{}} -> ozgaruvchi uchun  qabul qiluvchi
+{%%} -> funksiyalar uchun
+________________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 5.
+Nima uchun template fayllarni books/templates/books/ ko'rinishida
+(ikki marta app nomi bilan) joylashtiramiz?
+
+JAVOB:
+shunda boshqa tempale nomi bilan django adashtirib yuboradi
+________________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 6.
+{% extends %} va {% include %} o'rtasidagi farq nima?
+Har biri qachon ishlatiladi?
+
+JAVOB:
+________________________________________________________________
+________________________________________________________________
+________________________________________________________________
+{%extends%} bazaviy shablonda toliq kochirib  olish uchun
+{%include%} bir kichik qismini kitirish
+
+----------------------------------------------------------------
+SAVOL 7.
+Quyidagi kod template'da nima qaytaradi va nima uchun?
+
+    {{ kitob.muallif.ism_familiya }}
+
+JAVOB:
+kitob ichidagi muallifni ism familiyasiolish uchun
+________________________________________________________________
+________________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 8.
+Filter nima? Quyidagi filtrlar nima qiladi:
+  |upper, |length, |default, |date
+
+JAVOB:
+upper hamma harfni katta qilish uchun
+lenght uzunligini korish uchun
+default agar qiymat berilmasa avtomatik oladi
+date sana uchun
+________________________________________________________________
+________________________________________________________________
+
+
+================================================================
+                         ✓ TUGADI
+================================================================
